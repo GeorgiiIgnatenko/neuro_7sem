@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+1hw/data.txt.zip
+1hw/data.txt.download
+2hw/data/
